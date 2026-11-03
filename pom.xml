@@ -12,7 +12,7 @@
     <version>8.8.7</version>
     <packaging>war</packaging>
 
-    <name>Java Home myweb</name>
+    <name>Java Home myweb_v2</name>
     <url>https://maven.apache.org</url>
 
     <properties>
